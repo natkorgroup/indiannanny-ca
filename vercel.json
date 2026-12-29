@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/nannyagenciescontactus.asp",
+      "destination": "/nannyagenciescontactus.asp.html"
+    },
+    {
+      "source": "/nannyservices.asp",
+      "destination": "/nannyservices.asp.html"
+    },
+    {
+      "source": "/index.asp",
+      "destination": "/index.asp.html"
+    },
+    {
+      "source": "/childcareresources.asp",
+      "destination": "/childcareresources.asp.html"
+    }
+  ]
+}
